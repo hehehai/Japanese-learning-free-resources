@@ -1,5 +1,4 @@
-# Japanese-learning-
-A compilation of resources for Japanese learning enthusiast!
+
 # Learning Japanese
 
 [<img src="https://i.redd.it/d3lxqzkgy1241.jpg" alt="Japanese in a Nutshell" style="zoom: 15%;" />](https://i.ibb.co/nr4WDzQ/Untitled.png)
